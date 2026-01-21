@@ -1,0 +1,51 @@
+@CodeAffectionWebApi_HostAddress = http://localhost:5075
+
+# Get all candidates
+GET {{CodeAffectionWebApi_HostAddress}}/api/DCandidate
+Accept: application/json
+
+###
+
+# Get candidate by ID
+GET {{CodeAffectionWebApi_HostAddress}}/api/DCandidate/1
+Accept: application/json
+
+###
+
+# Create new candidate (POST) - Note: age must be a string
+POST {{CodeAffectionWebApi_HostAddress}}/api/DCandidate
+Content-Type: application/json
+
+{
+  "fullName": "John Doe",
+  "mobile": "1234567890",
+  "email": "john.doe@example.com",
+  "age": "30",
+  "bloodGroup": "O+",
+  "address": "123 Main St"
+}
+
+###
+
+# Update candidate (PUT)
+PUT {{CodeAffectionWebApi_HostAddress}}/api/DCandidate/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "fullName": "John Doe Updated",
+  "mobile": "1234567890",
+  "email": "john.doe@example.com",
+  "age": "31",
+  "bloodGroup": "O+",
+  "address": "123 Main St Updated"
+}
+
+###
+
+# Delete candidate
+DELETE {{CodeAffectionWebApi_HostAddress}}/api/DCandidate/1
+
+###
+
+# Response

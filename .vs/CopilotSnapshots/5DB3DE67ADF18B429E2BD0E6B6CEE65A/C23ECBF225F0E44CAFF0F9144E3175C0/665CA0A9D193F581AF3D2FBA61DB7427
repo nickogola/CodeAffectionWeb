@@ -1,0 +1,49 @@
+﻿@CodeAffectionWebApi_HostAddress = http://localhost:5075
+
+GET {{CodeAffectionWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{CodeAffectionWebApi_HostAddress}}/api/DCandidate
+Accept: application/json
+
+###
+
+GET {{CodeAffectionWebApi_HostAddress}}/api/DCandidate/1
+Accept: application/json
+
+###
+
+POST {{CodeAffectionWebApi_HostAddress}}/api/DCandidate
+Content-Type: application/json
+
+{
+  "fullName": "John Doe",
+  "mobile": "1234567890",
+  "email": "john.doe@example.com",
+  "age": "30",
+  "bloodGroup": "O+",
+  "address": "123 Main St"
+}
+
+###
+
+PUT {{CodeAffectionWebApi_HostAddress}}/api/DCandidate/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "fullName": "John Doe Updated",
+  "mobile": "1234567890",
+  "email": "john.doe@example.com",
+  "age": "31",
+  "bloodGroup": "O+",
+  "address": "123 Main St"
+}
+
+###
+
+DELETE {{CodeAffectionWebApi_HostAddress}}/api/DCandidate/1
+
+# Response

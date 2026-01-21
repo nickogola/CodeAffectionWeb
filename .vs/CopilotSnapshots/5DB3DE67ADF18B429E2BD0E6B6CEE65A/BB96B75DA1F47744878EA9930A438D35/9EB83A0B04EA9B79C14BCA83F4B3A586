@@ -1,0 +1,6 @@
+﻿@CodeAffectionWebApi_HostAddress = http://localhost:5075
+
+GET {{CodeAffectionWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

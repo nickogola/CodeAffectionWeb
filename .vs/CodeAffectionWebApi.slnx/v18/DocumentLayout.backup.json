@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|c:\\users\\ogola\\projects\\codeaffectionwebapi\\codeaffectionwebapi\\controllers\\dcandidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|solutionrelative:codeaffectionwebapi\\controllers\\dcandidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|c:\\users\\ogola\\projects\\codeaffectionwebapi\\codeaffectionwebapi\\models\\dcandidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|solutionrelative:codeaffectionwebapi\\models\\dcandidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|c:\\users\\ogola\\projects\\codeaffectionwebapi\\codeaffectionwebapi\\codeaffectionwebapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|solutionrelative:codeaffectionwebapi\\codeaffectionwebapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|c:\\users\\ogola\\projects\\codeaffectionwebapi\\codeaffectionwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|solutionrelative:codeaffectionwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|c:\\users\\ogola\\projects\\codeaffectionwebapi\\codeaffectionwebapi\\codeaffectionwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|solutionrelative:codeaffectionwebapi\\codeaffectionwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|c:\\users\\ogola\\projects\\codeaffectionwebapi\\codeaffectionwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|solutionrelative:codeaffectionwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|c:\\users\\ogola\\projects\\codeaffectionwebapi\\codeaffectionwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|solutionrelative:codeaffectionwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|c:\\users\\ogola\\projects\\codeaffectionwebapi\\codeaffectionwebapi\\models\\donationsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7855DDC4-7172-D8BB-02AD-A1801EB1FDE1}|CodeAffectionWebApi\\CodeAffectionWebApi.csproj|solutionrelative:codeaffectionwebapi\\models\\donationsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CodeAffectionWebApi",
+              "DocumentMoniker": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\CodeAffectionWebApi.csproj",
+              "RelativeDocumentMoniker": "CodeAffectionWebApi\\CodeAffectionWebApi.csproj",
+              "ToolTip": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\CodeAffectionWebApi.csproj",
+              "RelativeToolTip": "CodeAffectionWebApi\\CodeAffectionWebApi.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-30T10:43:22.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CodeAffectionWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CodeAffectionWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T04:32:31.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CodeAffectionWebApi.http",
+              "DocumentMoniker": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\CodeAffectionWebApi.http",
+              "RelativeDocumentMoniker": "CodeAffectionWebApi\\CodeAffectionWebApi.http",
+              "ToolTip": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\CodeAffectionWebApi.http",
+              "RelativeToolTip": "CodeAffectionWebApi\\CodeAffectionWebApi.http",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAWwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-30T04:10:33.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DCandidateController.cs",
+              "DocumentMoniker": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Controllers\\DCandidateController.cs",
+              "RelativeDocumentMoniker": "CodeAffectionWebApi\\Controllers\\DCandidateController.cs",
+              "ToolTip": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Controllers\\DCandidateController.cs",
+              "RelativeToolTip": "CodeAffectionWebApi\\Controllers\\DCandidateController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwEEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:50:36.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CodeAffectionWebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\appsettings.json",
+              "RelativeToolTip": "CodeAffectionWebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T03:25:45.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "CodeAffectionWebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Program.cs",
+              "RelativeToolTip": "CodeAffectionWebApi\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:24:04.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DCandidate.cs",
+              "DocumentMoniker": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Models\\DCandidate.cs",
+              "RelativeDocumentMoniker": "CodeAffectionWebApi\\Models\\DCandidate.cs",
+              "ToolTip": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Models\\DCandidate.cs",
+              "RelativeToolTip": "CodeAffectionWebApi\\Models\\DCandidate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:01:24.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DonationsDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Models\\DonationsDBContext.cs",
+              "RelativeDocumentMoniker": "CodeAffectionWebApi\\Models\\DonationsDBContext.cs",
+              "ToolTip": "C:\\Users\\ogola\\projects\\CodeAffectionWebApi\\CodeAffectionWebApi\\Models\\DonationsDBContext.cs",
+              "RelativeToolTip": "CodeAffectionWebApi\\Models\\DonationsDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T02:54:33.753Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
